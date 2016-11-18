@@ -22,3 +22,8 @@ Search using the Text Index
 $ curl  http://178.32.253.90:5000/images?where={"$text": {"$search": "foie gras"}}
 
 ```
+
+Swagger json
+```
+$ curl  http://178.32.253.90:5000/api-docs
+```
