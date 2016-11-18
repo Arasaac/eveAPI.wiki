@@ -12,8 +12,13 @@ $ curl  http://178.32.253.90:5000
 Exact search 
 
 ```bash
-$ curl  http://178.32.253.90:5000?where={"names.keyword": "to eat"}
+$ curl  http://178.32.253.90:5000/images?where={"names.keyword": "to eat"}
 
 ```
 
+Search using the Text Index
 
+```bash
+$ curl  http://178.32.253.90:5000/images?where={"$text": {"$search": "foie gras"}}
+
+```
